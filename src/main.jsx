@@ -2,6 +2,8 @@ import React, { useEffect, useState } from 'react'
 import { createRoot } from 'react-dom/client'
 import { ArrowDown, ArrowRight, ArrowUpRight, CarFront, Clock3, CookingPot, MapPin, Phone, Star, WashingMachine, Wifi, Wind, Accessibility, Menu, X } from 'lucide-react'
 import './styles.css'
+import roomImage from '../Room.jpg'
+import motelFrontImage from '../Motel front view.png'
 
 const attractions = [
   { distance: '0.2 mi', name: 'Moriarty Historical Society & Museum', type: 'Local history' },
@@ -24,42 +26,8 @@ function RouteMark() {
 }
 
 function MotelScene() {
-  return <div className="scene-wrap" aria-label="Illustration of a classic roadside motel beneath a New Mexico sunset" role="img">
-    <svg className="motel-scene" viewBox="0 0 900 570" fill="none" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid slice">
-      <defs>
-        <linearGradient id="sky" x1="450" y1="0" x2="450" y2="570" gradientUnits="userSpaceOnUse"><stop stopColor="#D7A47D"/><stop offset=".59" stopColor="#E9B98B"/><stop offset="1" stopColor="#EDD1A7"/></linearGradient>
-        <linearGradient id="ground" x1="450" y1="350" x2="450" y2="570" gradientUnits="userSpaceOnUse"><stop stopColor="#BD8A5D"/><stop offset="1" stopColor="#946B4D"/></linearGradient>
-      </defs>
-      <path fill="url(#sky)" d="M0 0h900v570H0z"/>
-      <circle cx="688" cy="157" r="49" fill="#F3D5A2" opacity=".9"/>
-      <path d="M0 344 91 308l52 14 75-59 78 52 75-39 70 53 82-73 68 45 74-24 74 51 64-16 77 34v224H0V344Z" fill="#BC8967"/>
-      <path d="m0 384 80-25 49 10 96-42 60 30 85-26 63 27 85-40 82 32 86-22 94 39 61-12 59 23v192H0V384Z" fill="#A77A59" opacity=".72"/>
-      <path fill="url(#ground)" d="M0 410h900v160H0z"/>
-      <path d="M0 455c154-29 274-18 440-1 155 16 284-9 460-31v147H0V455Z" fill="#C69B6E"/>
-      <path d="M0 510c211-34 416-9 587 7 103 10 218-14 313-31v84H0v-60Z" fill="#AE805D"/>
-      <path d="M38 444h69l-13 10H46l-8-10Zm15-8h40v8H53v-8Zm-7 18h60l8 31H55l-9-31Zm21-39 5-19 5 19h-10Zm-17 10 5-19 6 19H50Zm32 0 5-19 5 19H82Z" fill="#64513F"/>
-      <path d="M116 368h670v153H116V368Z" fill="#EEE3CE"/>
-      <path d="M106 368 450 279l356 89H106Z" fill="#725648"/>
-      <path d="M106 368h700v14H106z" fill="#5B463B"/>
-      <path d="M134 392h644v10H134z" fill="#C5A887"/>
-      <path d="M142 409h638v112H142V409Z" fill="#D9C9AD"/>
-      <path d="M146 415h631v9H146z" fill="#AF8D6C"/>
-      <path d="M145 428h633v93H145z" fill="#E9DDC8"/>
-      <path d="M179 441h89v80h-89z" fill="#5D5147"/><path d="M187 448h72v58h-72z" fill="#B3A287"/><path d="M195 455h57v45h-57z" fill="#35464A"/><path d="M222 455v45m-27-22h57" stroke="#D6C7AC" strokeWidth="3"/>
-      <path d="M294 441h88v80h-88z" fill="#5D5147"/><path d="M302 448h72v58h-72z" fill="#A99170"/><path d="M310 455h56v45h-56z" fill="#4A5958"/><path d="M338 455v45m-28-22h56" stroke="#D4C4A6" strokeWidth="3"/>
-      <path d="M407 427h83v94h-83z" fill="#634E40"/><path d="M414 435h69v86h-69z" fill="#9A795A"/><path d="M424 453h49v68h-49z" fill="#C9B99C"/><circle cx="466" cy="490" r="2.5" fill="#5F4D3F"/>
-      <path d="M515 441h88v80h-88z" fill="#5D5147"/><path d="M523 448h72v58h-72z" fill="#A99170"/><path d="M531 455h56v45h-56z" fill="#465552"/><path d="M559 455v45m-28-22h56" stroke="#D4C4A6" strokeWidth="3"/>
-      <path d="M629 441h89v80h-89z" fill="#5D5147"/><path d="M637 448h73v58h-73z" fill="#B3A287"/><path d="M645 455h57v45h-57z" fill="#35464A"/><path d="M673 455v45m-28-22h57" stroke="#D6C7AC" strokeWidth="3"/>
-      <path d="M123 389h652" stroke="#F6EBDC" strokeWidth="5"/>
-      <rect x="367" y="306" width="166" height="57" rx="2" fill="#F2E8D5" stroke="#654F41" strokeWidth="4"/>
-      <path d="M385 345v-19h12c13 0 18 7 18 16 0 11-7 18-19 18h-11v-15Zm9 7h3c6 0 9-4 9-10 0-5-3-9-9-9h-3v19Zm30-7v-19h25v7h-16v5h14v7h-14v6h17v7h-26v-13Zm48-20h9v32h-9v-32Zm21 20v-19h9v25h16v7h-25v-13Z" fill="#8A604B"/>
-      <path d="M349 363h202" stroke="#735444" strokeWidth="4"/>
-      <path d="M421 314v-27h59v27" stroke="#735444" strokeWidth="5"/>
-      <path d="M164 521h551" stroke="#765C47" strokeWidth="5"/>
-      <path d="m714 465 17-39 16 39h-33Zm3 0 3 56m19-56-3 56m-11-34h13" stroke="#6B523F" strokeWidth="4"/>
-      <path d="M755 481h50l-6 13h-38l-6-13Zm9-7 4-15 5 15h-9Zm17 0 4-15 5 15h-9Zm-23 24h50v5h-50" fill="#65513F"/>
-      <path d="M0 539c124-26 197-24 288-18m364 24c83-9 151-26 248-20" stroke="#D9B98B" strokeWidth="3" strokeDasharray="23 19"/>
-    </svg>
+  return <div className="scene-wrap">
+    <img className="motel-scene" src={motelFrontImage} alt="Front view of Lariat Motel on Route 66 in Moriarty, New Mexico" />
     <div className="scene-caption"><span>708 U.S. Route 66</span><span>Moriarty, New Mexico</span></div>
   </div>
 }
@@ -85,7 +53,7 @@ function App() {
   const [activeSection, setActiveSection] = useState('stay')
 
   useEffect(() => {
-    const sections = ['stay', 'rooms', 'around', 'reviews', 'visit'].map(id => document.getElementById(id)).filter(Boolean)
+    const sections = ['stay', 'rooms', 'food', 'around', 'reviews', 'visit'].map(id => document.getElementById(id)).filter(Boolean)
     const observer = new IntersectionObserver(entries => entries.forEach(entry => { if (entry.isIntersecting) setActiveSection(entry.target.id) }), { rootMargin: '-35% 0px -55% 0px' })
     sections.forEach(section => observer.observe(section))
     return () => observer.disconnect()
@@ -97,7 +65,7 @@ function App() {
     <header className="site-header">
       <a className="wordmark" href="#top" onClick={closeMenu} aria-label="Lariat Motel home"><span className="wordmark-icon">L</span><span>Lariat <em>Motel</em></span></a>
       <nav className={menuOpen ? 'main-nav open' : 'main-nav'} aria-label="Main navigation">
-        {[['stay', 'The stay'], ['rooms', 'Rooms'], ['around', 'Around here'], ['reviews', 'Guest notes']].map(([id, label]) => <a key={id} href={`#${id}`} onClick={closeMenu} className={activeSection === id ? 'active' : ''}>{label}</a>)}
+        {[['stay', 'The stay'], ['rooms', 'Rooms'], ['food', 'Food nearby'], ['around', 'Around here'], ['reviews', 'Guest notes']].map(([id, label]) => <a key={id} href={`#${id}`} onClick={closeMenu} className={activeSection === id ? 'active' : ''}>{label}</a>)}
         <a href="tel:+15058863855" className="nav-call">Call to book <ArrowUpRight size={15} /></a>
       </nav>
       <button className="menu-toggle" onClick={() => setMenuOpen(!menuOpen)} aria-label={menuOpen ? 'Close menu' : 'Open menu'}>{menuOpen ? <X /> : <Menu />}</button>
@@ -129,7 +97,7 @@ function App() {
         <div className="section-kicker reveal"><span>02 / Room to settle in</span><span className="kicker-line" /></div>
         <div className="rooms-head"><div><h2 className="reveal">Made for the<br /><span>miles ahead.</span></h2></div><p className="reveal">Stay the night or stay a while. Select rooms have the essentials to make longer trips feel a bit more like home.</p></div>
         <div className="room-feature reveal">
-          <div className="room-illustration" aria-hidden="true"><div className="room-window"><div /></div><div className="room-bed"><span /><span /></div><div className="room-lamp" /><div className="room-counter"><span /><span /><span /></div><div className="room-caption">A place to recharge</div></div>
+          <div className="room-illustration" aria-hidden="true"><img src={roomImage} alt="" /><div className="room-caption">A place to recharge</div></div>
           <div className="room-details"><div className="detail-top"><span>THE PRACTICAL DETAILS</span><span>01 — 04</span></div><h3>Everything<br />in its place.</h3><p>Cool off, catch a show, or make a simple meal. The useful things are already here.</p>
             <div className="amenity-grid"><div><Wind /><span>Air conditioning</span></div><div><Wifi /><span>Free Wi-Fi</span></div><div><CookingPot /><span>Kitchenettes in select rooms</span></div><div><CarFront /><span>Parking outside your door</span></div><div><WashingMachine /><span>Guest laundry on site</span></div><div><Accessibility /><span>Accessible features</span></div></div>
             <div className="room-foot"><span>Weekly rates available</span><a href="tel:+15058863855" className="circle-link" aria-label="Call Lariat Motel"><ArrowUpRight /></a></div>
@@ -138,8 +106,30 @@ function App() {
         <p className="dining-note reveal"><span className="dot" /> No restaurant on site. Route 66 diners and everyday eats are close by.</p>
       </section>
 
+      <section className="food-section section-pad" id="food">
+        <div className="section-kicker reveal"><span>03 / Good things to eat</span><span className="kicker-line" /></div>
+        <div className="food-head"><h2 className="reveal">Make yourself<br /><span>something good.</span></h2><p className="reveal">There’s no restaurant on site, but you can make a meal in select rooms or find a local bite just down Route 66.</p></div>
+        <div className="food-grid">
+          <article className="food-card kitchenette-card reveal">
+            <span className="food-number">01 / IN YOUR ROOM</span><h3>Room to cook<br />at your own pace.</h3>
+            <p>Kitchenette rooms include a full-size refrigerator, microwave, and sink for storing and preparing your own meals.</p>
+            <a href="#rooms" className="under-link">See room details <ArrowRight size={15} /></a>
+          </article>
+          <article className="food-card restaurant-card reveal">
+            <span className="food-number">02 / A COUPLE BLOCKS EAST</span><h3>LuLu’s Kitchen<br /><span>on Rt66</span></h3>
+            <p>Pick up breakfast burritos for an easy start to the day.</p>
+            <a href="https://www.google.com/maps/search/?api=1&query=LuLu%27s+Kitchen+on+Rt66+Moriarty+NM" target="_blank" rel="noreferrer" className="under-link">Find LuLu’s on the map <ArrowUpRight size={15} /></a>
+          </article>
+          <article className="food-card restaurant-card reveal">
+            <span className="food-number">03 / UNDER A MILE WEST</span><h3>Chili Hills<br /><span>Restaurant Moriarty</span></h3>
+            <p>Sit down for New Mexican and American dishes.</p>
+            <a href="https://www.google.com/maps/search/?api=1&query=Chili+Hills+Restaurant+Moriarty+NM" target="_blank" rel="noreferrer" className="under-link">Find Chili Hills on the map <ArrowUpRight size={15} /></a>
+          </article>
+        </div>
+      </section>
+
       <section className="around-section section-pad" id="around">
-        <div className="section-kicker reveal"><span>03 / Get to know Moriarty</span><span className="kicker-line" /></div>
+        <div className="section-kicker reveal"><span>04 / Get to know Moriarty</span><span className="kicker-line" /></div>
         <div className="around-head"><h2 className="reveal">A little<br /><span>off the map.</span></h2><p className="reveal">A small town with a long Route 66 story. Stretch your legs nearby, or take a short drive to see more.</p></div>
         <div className="around-content">
           <div className="map-card reveal">
@@ -159,7 +149,7 @@ function App() {
       </section>
 
       <section className="review-section section-pad" id="reviews">
-        <div className="section-kicker reveal"><span>04 / In their own words</span><span className="kicker-line" /></div>
+        <div className="section-kicker reveal"><span>05 / In their own words</span><span className="kicker-line" /></div>
         <div className="review-layout">
           <div className="review-score reveal"><span className="score-number">4.1</span><div className="score-stars">★★★★★</div><span className="score-label">58 Google reviews</span><span className="score-divider"/><p>Clean, quiet, and the kind of care that makes a difference after a long day on the road.</p></div>
           <div className="quote-panel reveal"><div className="quote-mark">“</div><blockquote key={activeReview}>{reviews[activeReview].quote}</blockquote><div className="quote-meta"><span>{reviews[activeReview].label}</span><span>{reviews[activeReview].date}</span></div><div className="quote-controls"><div className="quote-dots">{reviews.map((review, i) => <button key={review.label} className={activeReview === i ? 'selected' : ''} onClick={() => setActiveReview(i)} aria-label={`Show review ${i + 1}`} />)}</div><span>{String(activeReview + 1).padStart(2, '0')} <i>/</i> {String(reviews.length).padStart(2, '0')}</span></div></div>
@@ -168,7 +158,7 @@ function App() {
 
       <section className="visit-section section-pad" id="visit">
         <div className="visit-skyline" aria-hidden="true"><span /><span /><span /><span /><span /><span /></div>
-        <div className="section-kicker reveal"><span>05 / We’ll leave the light on</span><span className="kicker-line" /></div>
+        <div className="section-kicker reveal"><span>06 / We’ll leave the light on</span><span className="kicker-line" /></div>
         <div className="visit-main"><div><h2 className="reveal">Your next stop<br />is <span>right here.</span></h2><p className="reveal">Find us on Historic Route 66 in central Moriarty, just off I-40.</p></div><a href="tel:+15058863855" className="call-card reveal"><span className="call-icon"><Phone /></span><span className="call-caption">For availability & weekly rates</span><strong>(505) 886-3855</strong><span className="call-bottom">Give us a call <ArrowUpRight size={15} /></span></a></div>
         <div className="visit-address reveal"><MapPin size={17} /><span>708 U.S. Route 66, Moriarty, NM 87035</span><a href="https://www.google.com/maps/search/?api=1&query=708+US+Route+66+Moriarty+NM+87035" target="_blank" rel="noreferrer">Get directions <ArrowUpRight size={14} /></a></div>
       </section>
