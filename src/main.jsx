@@ -2,7 +2,7 @@ import React, { useEffect, useState } from 'react'
 import { createRoot } from 'react-dom/client'
 import { ArrowDown, ArrowRight, ArrowUpRight, CarFront, Clock3, CookingPot, MapPin, Phone, Star, WashingMachine, Wifi, Wind, Accessibility, Menu, X } from 'lucide-react'
 import './styles.css'
-import roomImage from '../Room.jpg'
+import roomImage from '../assets/Room.jpg'
 import motelFrontImage from '../Motel front view.png'
 
 const attractions = [
